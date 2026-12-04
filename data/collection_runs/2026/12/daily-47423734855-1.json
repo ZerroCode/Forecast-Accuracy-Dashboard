@@ -1,0 +1,624 @@
+{
+  "collector_finished_at_utc": "2026-12-04T20:57:24.768349Z",
+  "collector_started_at_utc": "2026-12-04T20:57:18.277721Z",
+  "discovery": [],
+  "expected": [
+    {
+      "provider": "open_meteo",
+      "snapshot_date_utc": "2026-12-04",
+      "station_id": "nyc_central_park",
+      "target_date_local": "2026-12-05"
+    },
+    {
+      "provider": "open_meteo",
+      "snapshot_date_utc": "2026-12-04",
+      "station_id": "los_angeles_lax",
+      "target_date_local": "2026-12-05"
+    },
+    {
+      "provider": "open_meteo",
+      "snapshot_date_utc": "2026-12-04",
+      "station_id": "chicago_midway",
+      "target_date_local": "2026-12-05"
+    },
+    {
+      "provider": "open_meteo",
+      "snapshot_date_utc": "2026-12-04",
+      "station_id": "miami_international",
+      "target_date_local": "2026-12-05"
+    },
+    {
+      "provider": "open_meteo",
+      "snapshot_date_utc": "2026-12-04",
+      "station_id": "dallas_fort_worth",
+      "target_date_local": "2026-12-05"
+    },
+    {
+      "provider": "open_meteo",
+      "snapshot_date_utc": "2026-12-04",
+      "station_id": "seattle_tacoma",
+      "target_date_local": "2026-12-05"
+    },
+    {
+      "provider": "open_meteo",
+      "snapshot_date_utc": "2026-12-04",
+      "station_id": "boston_logan",
+      "target_date_local": "2026-12-05"
+    },
+    {
+      "provider": "open_meteo",
+      "snapshot_date_utc": "2026-12-04",
+      "station_id": "san_francisco_sfo",
+      "target_date_local": "2026-12-05"
+    },
+    {
+      "provider": "nws",
+      "snapshot_date_utc": "2026-12-04",
+      "station_id": "nyc_central_park",
+      "target_date_local": "2026-12-05"
+    },
+    {
+      "provider": "nws",
+      "snapshot_date_utc": "2026-12-04",
+      "station_id": "los_angeles_lax",
+      "target_date_local": "2026-12-05"
+    },
+    {
+      "provider": "nws",
+      "snapshot_date_utc": "2026-12-04",
+      "station_id": "chicago_midway",
+      "target_date_local": "2026-12-05"
+    },
+    {
+      "provider": "nws",
+      "snapshot_date_utc": "2026-12-04",
+      "station_id": "miami_international",
+      "target_date_local": "2026-12-05"
+    },
+    {
+      "provider": "nws",
+      "snapshot_date_utc": "2026-12-04",
+      "station_id": "dallas_fort_worth",
+      "target_date_local": "2026-12-05"
+    },
+    {
+      "provider": "nws",
+      "snapshot_date_utc": "2026-12-04",
+      "station_id": "seattle_tacoma",
+      "target_date_local": "2026-12-05"
+    },
+    {
+      "provider": "nws",
+      "snapshot_date_utc": "2026-12-04",
+      "station_id": "boston_logan",
+      "target_date_local": "2026-12-05"
+    },
+    {
+      "provider": "nws",
+      "snapshot_date_utc": "2026-12-04",
+      "station_id": "san_francisco_sfo",
+      "target_date_local": "2026-12-05"
+    },
+    {
+      "provider": "openweathermap",
+      "snapshot_date_utc": "2026-12-04",
+      "station_id": "nyc_central_park",
+      "target_date_local": "2026-12-05"
+    },
+    {
+      "provider": "openweathermap",
+      "snapshot_date_utc": "2026-12-04",
+      "station_id": "los_angeles_lax",
+      "target_date_local": "2026-12-05"
+    },
+    {
+      "provider": "openweathermap",
+      "snapshot_date_utc": "2026-12-04",
+      "station_id": "chicago_midway",
+      "target_date_local": "2026-12-05"
+    },
+    {
+      "provider": "openweathermap",
+      "snapshot_date_utc": "2026-12-04",
+      "station_id": "miami_international",
+      "target_date_local": "2026-12-05"
+    },
+    {
+      "provider": "openweathermap",
+      "snapshot_date_utc": "2026-12-04",
+      "station_id": "dallas_fort_worth",
+      "target_date_local": "2026-12-05"
+    },
+    {
+      "provider": "openweathermap",
+      "snapshot_date_utc": "2026-12-04",
+      "station_id": "seattle_tacoma",
+      "target_date_local": "2026-12-05"
+    },
+    {
+      "provider": "openweathermap",
+      "snapshot_date_utc": "2026-12-04",
+      "station_id": "boston_logan",
+      "target_date_local": "2026-12-05"
+    },
+    {
+      "provider": "openweathermap",
+      "snapshot_date_utc": "2026-12-04",
+      "station_id": "san_francisco_sfo",
+      "target_date_local": "2026-12-05"
+    },
+    {
+      "provider": "pirate_weather",
+      "snapshot_date_utc": "2026-12-04",
+      "station_id": "nyc_central_park",
+      "target_date_local": "2026-12-05"
+    },
+    {
+      "provider": "pirate_weather",
+      "snapshot_date_utc": "2026-12-04",
+      "station_id": "los_angeles_lax",
+      "target_date_local": "2026-12-05"
+    },
+    {
+      "provider": "pirate_weather",
+      "snapshot_date_utc": "2026-12-04",
+      "station_id": "chicago_midway",
+      "target_date_local": "2026-12-05"
+    },
+    {
+      "provider": "pirate_weather",
+      "snapshot_date_utc": "2026-12-04",
+      "station_id": "miami_international",
+      "target_date_local": "2026-12-05"
+    },
+    {
+      "provider": "pirate_weather",
+      "snapshot_date_utc": "2026-12-04",
+      "station_id": "dallas_fort_worth",
+      "target_date_local": "2026-12-05"
+    },
+    {
+      "provider": "pirate_weather",
+      "snapshot_date_utc": "2026-12-04",
+      "station_id": "seattle_tacoma",
+      "target_date_local": "2026-12-05"
+    },
+    {
+      "provider": "pirate_weather",
+      "snapshot_date_utc": "2026-12-04",
+      "station_id": "boston_logan",
+      "target_date_local": "2026-12-05"
+    },
+    {
+      "provider": "pirate_weather",
+      "snapshot_date_utc": "2026-12-04",
+      "station_id": "san_francisco_sfo",
+      "target_date_local": "2026-12-05"
+    },
+    {
+      "provider": "visual_crossing",
+      "snapshot_date_utc": "2026-12-04",
+      "station_id": "nyc_central_park",
+      "target_date_local": "2026-12-05"
+    },
+    {
+      "provider": "visual_crossing",
+      "snapshot_date_utc": "2026-12-04",
+      "station_id": "los_angeles_lax",
+      "target_date_local": "2026-12-05"
+    },
+    {
+      "provider": "visual_crossing",
+      "snapshot_date_utc": "2026-12-04",
+      "station_id": "chicago_midway",
+      "target_date_local": "2026-12-05"
+    },
+    {
+      "provider": "visual_crossing",
+      "snapshot_date_utc": "2026-12-04",
+      "station_id": "miami_international",
+      "target_date_local": "2026-12-05"
+    },
+    {
+      "provider": "visual_crossing",
+      "snapshot_date_utc": "2026-12-04",
+      "station_id": "dallas_fort_worth",
+      "target_date_local": "2026-12-05"
+    },
+    {
+      "provider": "visual_crossing",
+      "snapshot_date_utc": "2026-12-04",
+      "station_id": "seattle_tacoma",
+      "target_date_local": "2026-12-05"
+    },
+    {
+      "provider": "visual_crossing",
+      "snapshot_date_utc": "2026-12-04",
+      "station_id": "boston_logan",
+      "target_date_local": "2026-12-05"
+    },
+    {
+      "provider": "visual_crossing",
+      "snapshot_date_utc": "2026-12-04",
+      "station_id": "san_francisco_sfo",
+      "target_date_local": "2026-12-05"
+    }
+  ],
+  "failure_count": 0,
+  "github_job": "collect",
+  "github_run_attempt": "1",
+  "github_run_id": "47423734855",
+  "job_started_at_utc": "2026-12-04T20:57:09Z",
+  "kind": "daily",
+  "requests": [
+    {
+      "provider": "open_meteo",
+      "request_finished_at_utc": "2026-12-04T20:57:18.395722Z",
+      "request_seconds": 0.117,
+      "request_started_at_utc": "2026-12-04T20:57:18.278326Z",
+      "station_id": "nyc_central_park",
+      "status": "response_received",
+      "target_date_local": "2026-12-05"
+    },
+    {
+      "provider": "open_meteo",
+      "request_finished_at_utc": "2026-12-04T20:57:18.517698Z",
+      "request_seconds": 0.121,
+      "request_started_at_utc": "2026-12-04T20:57:18.396391Z",
+      "station_id": "los_angeles_lax",
+      "status": "response_received",
+      "target_date_local": "2026-12-05"
+    },
+    {
+      "provider": "open_meteo",
+      "request_finished_at_utc": "2026-12-04T20:57:18.633294Z",
+      "request_seconds": 0.115,
+      "request_started_at_utc": "2026-12-04T20:57:18.518504Z",
+      "station_id": "chicago_midway",
+      "status": "response_received",
+      "target_date_local": "2026-12-05"
+    },
+    {
+      "provider": "open_meteo",
+      "request_finished_at_utc": "2026-12-04T20:57:18.754739Z",
+      "request_seconds": 0.121,
+      "request_started_at_utc": "2026-12-04T20:57:18.634234Z",
+      "station_id": "miami_international",
+      "status": "response_received",
+      "target_date_local": "2026-12-05"
+    },
+    {
+      "provider": "open_meteo",
+      "request_finished_at_utc": "2026-12-04T20:57:18.871019Z",
+      "request_seconds": 0.116,
+      "request_started_at_utc": "2026-12-04T20:57:18.755492Z",
+      "station_id": "dallas_fort_worth",
+      "status": "response_received",
+      "target_date_local": "2026-12-05"
+    },
+    {
+      "provider": "open_meteo",
+      "request_finished_at_utc": "2026-12-04T20:57:18.996043Z",
+      "request_seconds": 0.124,
+      "request_started_at_utc": "2026-12-04T20:57:18.871758Z",
+      "station_id": "seattle_tacoma",
+      "status": "response_received",
+      "target_date_local": "2026-12-05"
+    },
+    {
+      "provider": "open_meteo",
+      "request_finished_at_utc": "2026-12-04T20:57:19.095212Z",
+      "request_seconds": 0.098,
+      "request_started_at_utc": "2026-12-04T20:57:18.996769Z",
+      "station_id": "boston_logan",
+      "status": "response_received",
+      "target_date_local": "2026-12-05"
+    },
+    {
+      "provider": "open_meteo",
+      "request_finished_at_utc": "2026-12-04T20:57:19.211131Z",
+      "request_seconds": 0.115,
+      "request_started_at_utc": "2026-12-04T20:57:19.095991Z",
+      "station_id": "san_francisco_sfo",
+      "status": "response_received",
+      "target_date_local": "2026-12-05"
+    },
+    {
+      "provider": "nws",
+      "request_finished_at_utc": "2026-12-04T20:57:19.396391Z",
+      "request_seconds": 0.182,
+      "request_started_at_utc": "2026-12-04T20:57:19.214032Z",
+      "station_id": "nyc_central_park",
+      "status": "response_received",
+      "target_date_local": "2026-12-05"
+    },
+    {
+      "provider": "nws",
+      "request_finished_at_utc": "2026-12-04T20:57:19.452708Z",
+      "request_seconds": 0.056,
+      "request_started_at_utc": "2026-12-04T20:57:19.397123Z",
+      "station_id": "los_angeles_lax",
+      "status": "response_received",
+      "target_date_local": "2026-12-05"
+    },
+    {
+      "provider": "nws",
+      "request_finished_at_utc": "2026-12-04T20:57:19.502210Z",
+      "request_seconds": 0.049,
+      "request_started_at_utc": "2026-12-04T20:57:19.453436Z",
+      "station_id": "chicago_midway",
+      "status": "response_received",
+      "target_date_local": "2026-12-05"
+    },
+    {
+      "provider": "nws",
+      "request_finished_at_utc": "2026-12-04T20:57:19.612437Z",
+      "request_seconds": 0.109,
+      "request_started_at_utc": "2026-12-04T20:57:19.502946Z",
+      "station_id": "miami_international",
+      "status": "response_received",
+      "target_date_local": "2026-12-05"
+    },
+    {
+      "provider": "nws",
+      "request_finished_at_utc": "2026-12-04T20:57:19.707877Z",
+      "request_seconds": 0.095,
+      "request_started_at_utc": "2026-12-04T20:57:19.613149Z",
+      "station_id": "dallas_fort_worth",
+      "status": "response_received",
+      "target_date_local": "2026-12-05"
+    },
+    {
+      "provider": "nws",
+      "request_finished_at_utc": "2026-12-04T20:57:19.795408Z",
+      "request_seconds": 0.087,
+      "request_started_at_utc": "2026-12-04T20:57:19.708592Z",
+      "station_id": "seattle_tacoma",
+      "status": "response_received",
+      "target_date_local": "2026-12-05"
+    },
+    {
+      "provider": "nws",
+      "request_finished_at_utc": "2026-12-04T20:57:19.884955Z",
+      "request_seconds": 0.089,
+      "request_started_at_utc": "2026-12-04T20:57:19.796179Z",
+      "station_id": "boston_logan",
+      "status": "response_received",
+      "target_date_local": "2026-12-05"
+    },
+    {
+      "provider": "nws",
+      "request_finished_at_utc": "2026-12-04T20:57:20.047495Z",
+      "request_seconds": 0.16,
+      "request_started_at_utc": "2026-12-04T20:57:19.887510Z",
+      "station_id": "san_francisco_sfo",
+      "status": "response_received",
+      "target_date_local": "2026-12-05"
+    },
+    {
+      "provider": "openweathermap",
+      "request_finished_at_utc": "2026-12-04T20:57:20.246209Z",
+      "request_seconds": 0.155,
+      "request_started_at_utc": "2026-12-04T20:57:20.091306Z",
+      "station_id": "nyc_central_park",
+      "status": "response_received",
+      "target_date_local": "2026-12-05"
+    },
+    {
+      "provider": "openweathermap",
+      "request_finished_at_utc": "2026-12-04T20:57:20.383897Z",
+      "request_seconds": 0.137,
+      "request_started_at_utc": "2026-12-04T20:57:20.246943Z",
+      "station_id": "los_angeles_lax",
+      "status": "response_received",
+      "target_date_local": "2026-12-05"
+    },
+    {
+      "provider": "openweathermap",
+      "request_finished_at_utc": "2026-12-04T20:57:20.519526Z",
+      "request_seconds": 0.135,
+      "request_started_at_utc": "2026-12-04T20:57:20.384624Z",
+      "station_id": "chicago_midway",
+      "status": "response_received",
+      "target_date_local": "2026-12-05"
+    },
+    {
+      "provider": "openweathermap",
+      "request_finished_at_utc": "2026-12-04T20:57:20.655102Z",
+      "request_seconds": 0.135,
+      "request_started_at_utc": "2026-12-04T20:57:20.520371Z",
+      "station_id": "miami_international",
+      "status": "response_received",
+      "target_date_local": "2026-12-05"
+    },
+    {
+      "provider": "openweathermap",
+      "request_finished_at_utc": "2026-12-04T20:57:20.795748Z",
+      "request_seconds": 0.14,
+      "request_started_at_utc": "2026-12-04T20:57:20.655865Z",
+      "station_id": "dallas_fort_worth",
+      "status": "response_received",
+      "target_date_local": "2026-12-05"
+    },
+    {
+      "provider": "openweathermap",
+      "request_finished_at_utc": "2026-12-04T20:57:20.940667Z",
+      "request_seconds": 0.144,
+      "request_started_at_utc": "2026-12-04T20:57:20.796517Z",
+      "station_id": "seattle_tacoma",
+      "status": "response_received",
+      "target_date_local": "2026-12-05"
+    },
+    {
+      "provider": "openweathermap",
+      "request_finished_at_utc": "2026-12-04T20:57:21.081021Z",
+      "request_seconds": 0.14,
+      "request_started_at_utc": "2026-12-04T20:57:20.941497Z",
+      "station_id": "boston_logan",
+      "status": "response_received",
+      "target_date_local": "2026-12-05"
+    },
+    {
+      "provider": "openweathermap",
+      "request_finished_at_utc": "2026-12-04T20:57:21.217925Z",
+      "request_seconds": 0.136,
+      "request_started_at_utc": "2026-12-04T20:57:21.081839Z",
+      "station_id": "san_francisco_sfo",
+      "status": "response_received",
+      "target_date_local": "2026-12-05"
+    },
+    {
+      "provider": "pirate_weather",
+      "request_finished_at_utc": "2026-12-04T20:57:21.606231Z",
+      "request_seconds": 0.355,
+      "request_started_at_utc": "2026-12-04T20:57:21.250853Z",
+      "station_id": "nyc_central_park",
+      "status": "response_received",
+      "target_date_local": "2026-12-05"
+    },
+    {
+      "provider": "pirate_weather",
+      "request_finished_at_utc": "2026-12-04T20:57:21.924385Z",
+      "request_seconds": 0.317,
+      "request_started_at_utc": "2026-12-04T20:57:21.607001Z",
+      "station_id": "los_angeles_lax",
+      "status": "response_received",
+      "target_date_local": "2026-12-05"
+    },
+    {
+      "provider": "pirate_weather",
+      "request_finished_at_utc": "2026-12-04T20:57:22.162102Z",
+      "request_seconds": 0.237,
+      "request_started_at_utc": "2026-12-04T20:57:21.925181Z",
+      "station_id": "chicago_midway",
+      "status": "response_received",
+      "target_date_local": "2026-12-05"
+    },
+    {
+      "provider": "pirate_weather",
+      "request_finished_at_utc": "2026-12-04T20:57:22.371688Z",
+      "request_seconds": 0.209,
+      "request_started_at_utc": "2026-12-04T20:57:22.162859Z",
+      "station_id": "miami_international",
+      "status": "response_received",
+      "target_date_local": "2026-12-05"
+    },
+    {
+      "provider": "pirate_weather",
+      "request_finished_at_utc": "2026-12-04T20:57:22.501321Z",
+      "request_seconds": 0.129,
+      "request_started_at_utc": "2026-12-04T20:57:22.372460Z",
+      "station_id": "dallas_fort_worth",
+      "status": "response_received",
+      "target_date_local": "2026-12-05"
+    },
+    {
+      "provider": "pirate_weather",
+      "request_finished_at_utc": "2026-12-04T20:57:22.636115Z",
+      "request_seconds": 0.134,
+      "request_started_at_utc": "2026-12-04T20:57:22.502112Z",
+      "station_id": "seattle_tacoma",
+      "status": "response_received",
+      "target_date_local": "2026-12-05"
+    },
+    {
+      "provider": "pirate_weather",
+      "request_finished_at_utc": "2026-12-04T20:57:22.880894Z",
+      "request_seconds": 0.244,
+      "request_started_at_utc": "2026-12-04T20:57:22.636883Z",
+      "station_id": "boston_logan",
+      "status": "response_received",
+      "target_date_local": "2026-12-05"
+    },
+    {
+      "provider": "pirate_weather",
+      "request_finished_at_utc": "2026-12-04T20:57:23.099378Z",
+      "request_seconds": 0.218,
+      "request_started_at_utc": "2026-12-04T20:57:22.881677Z",
+      "station_id": "san_francisco_sfo",
+      "status": "response_received",
+      "target_date_local": "2026-12-05"
+    },
+    {
+      "provider": "visual_crossing",
+      "request_finished_at_utc": "2026-12-04T20:57:23.412247Z",
+      "request_seconds": 0.309,
+      "request_started_at_utc": "2026-12-04T20:57:23.103580Z",
+      "station_id": "nyc_central_park",
+      "status": "response_received",
+      "target_date_local": "2026-12-05"
+    },
+    {
+      "provider": "visual_crossing",
+      "request_finished_at_utc": "2026-12-04T20:57:23.634088Z",
+      "request_seconds": 0.219,
+      "request_started_at_utc": "2026-12-04T20:57:23.415008Z",
+      "station_id": "los_angeles_lax",
+      "status": "response_received",
+      "target_date_local": "2026-12-05"
+    },
+    {
+      "provider": "visual_crossing",
+      "request_finished_at_utc": "2026-12-04T20:57:23.836343Z",
+      "request_seconds": 0.201,
+      "request_started_at_utc": "2026-12-04T20:57:23.635256Z",
+      "station_id": "chicago_midway",
+      "status": "response_received",
+      "target_date_local": "2026-12-05"
+    },
+    {
+      "provider": "visual_crossing",
+      "request_finished_at_utc": "2026-12-04T20:57:24.017326Z",
+      "request_seconds": 0.18,
+      "request_started_at_utc": "2026-12-04T20:57:23.837222Z",
+      "station_id": "miami_international",
+      "status": "response_received",
+      "target_date_local": "2026-12-05"
+    },
+    {
+      "provider": "visual_crossing",
+      "request_finished_at_utc": "2026-12-04T20:57:24.198826Z",
+      "request_seconds": 0.181,
+      "request_started_at_utc": "2026-12-04T20:57:24.018198Z",
+      "station_id": "dallas_fort_worth",
+      "status": "response_received",
+      "target_date_local": "2026-12-05"
+    },
+    {
+      "provider": "visual_crossing",
+      "request_finished_at_utc": "2026-12-04T20:57:24.378434Z",
+      "request_seconds": 0.179,
+      "request_started_at_utc": "2026-12-04T20:57:24.199690Z",
+      "station_id": "seattle_tacoma",
+      "status": "response_received",
+      "target_date_local": "2026-12-05"
+    },
+    {
+      "provider": "visual_crossing",
+      "request_finished_at_utc": "2026-12-04T20:57:24.582158Z",
+      "request_seconds": 0.203,
+      "request_started_at_utc": "2026-12-04T20:57:24.379308Z",
+      "station_id": "boston_logan",
+      "status": "response_received",
+      "target_date_local": "2026-12-05"
+    },
+    {
+      "provider": "visual_crossing",
+      "request_finished_at_utc": "2026-12-04T20:57:24.763692Z",
+      "request_seconds": 0.181,
+      "request_started_at_utc": "2026-12-04T20:57:24.583073Z",
+      "station_id": "san_francisco_sfo",
+      "status": "response_received",
+      "target_date_local": "2026-12-05"
+    }
+  ],
+  "runner_ready_at_utc": "2026-12-04T20:57:10Z",
+  "schema_version": 1,
+  "status": "completed",
+  "timing_status": "available",
+  "trigger": "schedule",
+  "trigger_schedule": "17 12 * * *",
+  "workflow_created_at_utc": "2026-12-04T20:57:06Z",
+  "workflow_started_at_utc": "2026-12-04T20:57:06Z",
+  "workflow_url": "https://github.com/ZerroCode/forecast-accuracy-dashboard/actions/runs/47423734855"
+}
